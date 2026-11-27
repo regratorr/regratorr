@@ -27,8 +27,7 @@ Basic DNI criteria
 
 If you're coming up to me only to flirt
 
-Under 15
-
+Under 16
 ───────────────────────────────────────────────────────────────────────────
 
 <p align="center">
