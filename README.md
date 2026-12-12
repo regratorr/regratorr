@@ -28,7 +28,7 @@ Dni: Basic DNI, if you're coming up to me only to flirt & under 16
 <details>
 <summary>Where and how to find me 🦇 !</summary>
 <br>
-*Ponies I use and area I'm at depend on which server I'm playing on!*
+<i>Ponies I use and area I'm at depend on which server I'm playing on!*</i>
 
 Where to find me:
 
