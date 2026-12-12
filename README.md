@@ -35,7 +35,9 @@ Where to find me:
 18+ server - Hoyo area (Ponies I use on 18+ server are mainly from hoyo games)
 
 Safe server - Mcyt area (Ponies I use on safe are only mcyt related)
+
 ――――――――――――――
+
 Most used ponies:
 Chuuya, Aoba, Pantalone, Lumine, Phainon, Midori & Avery
 </details>
