@@ -22,6 +22,7 @@ he/him ✦ 20
 <summary>Byi & Dni 🦇 !</summary>
 <br>
 Byi: I'm mostly afk/offtab so you will need to whisper to get my attention, I can be awkward around people if there's nothing to talk about so sorry for that, free to sit close to me if I have c+h in my name (if I don't then please do not do that), you can usually find me only in 18+ server but I do occasionally play on safe server, I block and hide freely!
+
   
 Dni: Basic DNI, if you're coming up to me only to flirt & under 16
 </details>
