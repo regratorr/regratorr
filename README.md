@@ -1,38 +1,50 @@
-<img width="783" height="400" alt="89d1c28022f15195e0c1889187284137" src="https://github.com/user-attachments/assets/b89f7da7-462c-41e2-89b9-c5bb3f327c9a" />
-───────────────────────────────────────────────────────────────────────────
+<div align="center">
+<table>
+<tr>
+<td>
+<div align="center">
+<br>
+<img src="https://i.pinimg.com/736x/05/49/7f/05497f65569a95b3a3cf3e834b3d20e5.jpg" width="500" alt=Banner" />
+</div>
+<div align="center">
+<a href="https://www.instagram.com/_vampiressoul">Insta</a> <a href="https://www.tiktok.com/@usersyrith">Tiktok</a> <a href="https://x.com/zanndeei">Twitter</a> <a href="https://regratorr.atabook.org/">Atabook</a>
+</div>
+<div align="center">
+――――――――――――――
+<details>
+<summary>About me! 🦇 !</summary>
+<br>
+Vincent / Hyugo / Chuu but feel free to call me whatever my current pony is!
+  
+he/him ✦ 20
+</details>
+<details>
+<summary>Byi & Dni! 🦇 !</summary>
+<br>
+Byi: I'm mostly afk/offtab so you will need to whisper to get my attention, I can be awkward around people if there's nothing to talk about so sorry for that, free to sit close to me if I have c+h in my name (if I don't then please do not do that), you can usually find me only in 18+ server but I do occasionally play on safe server, I block and hide freely!
+  
+Dni: Basic DNI, if you're coming up to me only to flirt & under 16
+</details>
+<details>
+<summary>Where and how to find me! 🦇 !</summary>
+<br>
+Ponies I use and area I'm at depend on which server I'm playing on!
 
-Vincent / Feofan but feel free to call me whatever my pony currently is ^^
+Where to find me:
+18+ server - Hoyo area
+Safe server - Mcyt area
 
-I'm 20 y/o so please if you are under 18 interact with caution
+Most used ponies:
+Chuuya, Aoba, Pantalone, Lumine, Phainon, Midori (All on 18+) & Avery (on safe but you'll be able to find me as parrot soon too)
+</details>
 
-───────────
-
-BYI!!
-
-Feel free to sit close to me if I have c+h in my name, if I don't then please do not do that
-
-I'm usually offtab so you will need w2i otherwise I'll end up missing what was said
-
-I can be awkward around people if there's nothing to talk about
-
-You can usually find me only in 18+ server but I do occasionally play on safe server
-
-I block and hide freely!
-
-───────────
-
-DNI!!
-
-Basic DNI criteria
-
-If you're coming up to me only to flirt
-
-Under 16
-
-───────────────────────────────────────────────────────────────────────────
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=bxwflttjtz0p3lorh331gig9p&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=bxwflttjtz0p3lorh331gig9p&cover_image=true&theme=spotify-embed&show_offline=true&background_color=231f2d&interchange=true&profanity=false&hide_remaster=false&mode=dark&bar_color=6b4d7c&bar_color_cover=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=bxwflttjtz0p3lorh331gig9p&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=true">
   </a>
 </p>
+</td>
+</tr>
+</table>
+</div>
