@@ -28,7 +28,7 @@ Dni: Basic DNI, if you're coming up to me only to flirt & under 16
 <details>
 <summary>Where and how to find me 🦇 !</summary>
 <br>
-Ponies I use and area I'm at depend on which server I'm playing on!
+*Ponies I use and area I'm at depend on which server I'm playing on!*
 
 Where to find me:
 
@@ -38,8 +38,7 @@ Safe server - Mcyt area (Ponies I use on safe are only mcyt related)
 
 ――――――――――――――
 
-Most used ponies:
-Chuuya, Aoba, Pantalone, Lumine, Phainon, Midori & Avery
+Most used ponies: Chuuya, Aoba, Pantalone, Lumine, Phainon, Midori & Avery
 </details>
 
 
