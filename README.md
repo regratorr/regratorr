@@ -4,7 +4,7 @@
 <td>
 <div align="center">
 <br>
-<img src="https://i.pinimg.com/736x/05/49/7f/05497f65569a95b3a3cf3e834b3d20e5.jpg" width="500" alt=Banner" />
+<img src="https://i.pinimg.com/736x/fe/9b/aa/fe9baac6bf1537dcffd44aa82e68208a.jpg" width="500" alt=Banner" />
 </div>
 <div align="center">
 <a href="https://www.instagram.com/_vampiressoul">Insta</a> <a href="https://www.tiktok.com/@usersyrith">Tiktok</a> <a href="https://x.com/zanndeei">Twitter</a> <a href="https://regratorr.atabook.org/">Atabook</a>
